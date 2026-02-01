@@ -8,3 +8,8 @@ dependencies = [
     "pydantic>=2.12.5",
     "temporalio>=1.21.1",
 ]
+
+[dependency-groups]
+dev = [
+    "pyright>=1.1.408",
+]
